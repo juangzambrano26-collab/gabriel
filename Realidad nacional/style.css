@@ -1,0 +1,846 @@
+/* =========================
+RESET GENERAL
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0F172A;
+color:white;
+height:100vh;
+overflow:hidden;
+position:relative;
+}
+
+/* =========================
+CONTENEDOR PRINCIPAL
+========================= */
+
+.hero{
+width:100%;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+position:relative;
+z-index:5;
+
+}
+
+/* =========================
+TARJETA CENTRAL
+========================= */
+
+.glass-card{
+
+width:800px;
+max-width:90%;
+
+padding:50px;
+
+text-align:center;
+
+border-radius:30px;
+
+background:rgba(255,255,255,0.08);
+
+border:1px solid rgba(255,255,255,0.15);
+
+backdrop-filter:blur(15px);
+
+box-shadow:
+0 15px 40px rgba(0,0,0,0.4);
+
+}
+
+/* =========================
+TITULO
+========================= */
+
+.glass-card h1{
+
+font-size:4rem;
+
+font-weight:800;
+
+line-height:1.1;
+
+margin-bottom:20px;
+}
+
+.glass-card h1 span{
+
+display:block;
+
+color:#F59E0B;
+
+}
+
+.glass-card p{
+
+font-size:1.2rem;
+
+color:#d7d7d7;
+
+margin-top:15px;
+
+}
+/* =========================
+FONDO ANIMADO
+========================= */
+
+.background-container{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+display:flex;
+justify-content:space-between;
+overflow:hidden;
+z-index:1;
+}
+
+.image-column{
+width:300px;
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:20px;
+opacity:0.18;
+}
+
+.image-column img{
+width:240px;
+height:240px;
+object-fit:cover;
+border-radius:25px;
+box-shadow:0 0 20px rgba(255,255,255,0.1);
+}
+
+/* COLUMNA IZQUIERDA */
+
+.left-column{
+animation:moveDown 30s linear infinite;
+}
+
+/* COLUMNA DERECHA */
+
+.right-column{
+animation:moveUp 30s linear infinite;
+}
+
+@keyframes moveDown{
+0%{
+transform:translateY(-500px);
+}
+100%{
+transform:translateY(100vh);
+}
+}
+
+@keyframes moveUp{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-500px);
+}
+}
+/* =========================
+FIGURAS DECORATIVAS
+========================= */
+
+.shape{
+position:absolute;
+border-radius:50%;
+filter:blur(80px);
+z-index:0;
+}
+
+.shape1{
+width:300px;
+height:300px;
+background:#F59E0B;
+top:-100px;
+left:-100px;
+opacity:0.15;
+}
+
+.shape2{
+width:250px;
+height:250px;
+background:#10B981;
+bottom:-80px;
+right:-80px;
+opacity:0.12;
+}
+
+.shape3{
+width:180px;
+height:180px;
+background:#3B82F6;
+top:40%;
+right:20%;
+opacity:0.08;
+}
+
+/* =========================
+ICONOS FLOTANTES
+========================= */
+
+.floating-icons{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:2;
+}
+
+.floating-icons span{
+position:absolute;
+font-size:2rem;
+opacity:0.15;
+animation:float 8s ease-in-out infinite;
+}
+
+.floating-icons span:nth-child(1){
+top:15%;
+left:15%;
+}
+
+.floating-icons span:nth-child(2){
+top:25%;
+right:20%;
+}
+
+.floating-icons span:nth-child(3){
+bottom:20%;
+left:20%;
+}
+
+.floating-icons span:nth-child(4){
+bottom:15%;
+right:18%;
+}
+
+.floating-icons span:nth-child(5){
+top:50%;
+left:8%;
+}
+
+.floating-icons span:nth-child(6){
+top:60%;
+right:10%;
+}
+
+.floating-icons span:nth-child(7){
+top:10%;
+right:40%;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+/* =========================
+BOTONES NAVEGACIÓN
+========================= */
+
+.navigation{
+position:fixed;
+bottom:25px;
+left:50%;
+transform:translateX(-50%);
+display:flex;
+gap:15px;
+z-index:20;
+}
+
+.nav-btn{
+text-decoration:none;
+color:white;
+background:#1E293B;
+padding:14px 25px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.1);
+font-weight:600;
+transition:0.3s;
+cursor:pointer;
+}
+
+.nav-btn:hover{
+transform:translateY(-5px);
+background:#F59E0B;
+color:#0F172A;
+box-shadow:0 10px 25px rgba(245,158,11,0.4);
+}
+
+.home-btn{
+background:#10B981;
+}
+
+.home-btn:hover{
+background:#34D399;
+color:#0F172A;
+}
+
+.disabled{
+opacity:0.4;
+pointer-events:none;
+}
+/* =========================
+LINEA DECORATIVA
+========================= */
+
+.subtitle-line{
+width:180px;
+height:5px;
+margin:20px auto;
+border-radius:20px;
+background:linear-gradient(
+90deg,
+#F59E0B,
+#10B981
+);
+}
+
+/* =========================
+EQUIPO
+========================= */
+
+.team-box{
+margin-top:25px;
+}
+
+.team-box h3{
+color:#F59E0B;
+margin-bottom:15px;
+font-size:1.4rem;
+}
+
+.team-box ul{
+list-style:none;
+}
+
+.team-box li{
+margin:10px 0;
+font-size:1rem;
+color:#E5E7EB;
+}
+
+/* =========================
+MEJORAS TARJETA
+========================= */
+
+.glass-card{
+transition:0.4s;
+}
+
+.glass-card:hover{
+transform:translateY(-5px);
+box-shadow:
+0 20px 60px rgba(0,0,0,0.5);
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+.glass-card{
+padding:30px;
+}
+
+.glass-card h1{
+font-size:2.5rem;
+}
+
+.glass-card p{
+font-size:1rem;
+}
+
+.image-column{
+width:120px;
+}
+
+.image-column img{
+width:100px;
+height:100px;
+}
+
+.navigation{
+gap:8px;
+}
+
+.nav-btn{
+padding:10px 15px;
+font-size:0.9rem;
+}
+
+}
+
+@media(max-width:600px){
+
+.glass-card h1{
+font-size:2rem;
+}
+
+.glass-card{
+padding:20px;
+}
+
+.image-column{
+display:none;
+}
+
+}
+.page-title{
+text-align:center;
+font-size:3rem;
+margin-top:40px;
+margin-bottom:30px;
+color:#F59E0B;
+}
+
+.cards-container{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:30px;
+padding:20px;
+}
+/* =========================
+PAGINA CAPITALISMO
+========================= */
+
+.page-title{
+text-align:center;
+font-size:3rem;
+margin-top:40px;
+margin-bottom:30px;
+color:#F59E0B;
+position:relative;
+z-index:10;
+}
+
+.cards-container{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:30px;
+padding:20px;
+position:relative;
+z-index:10;
+}
+
+/* =========================
+TARJETAS 3D
+========================= */
+
+.card{
+width:260px;
+height:340px;
+perspective:1000px;
+cursor:pointer;
+position:relative;
+}
+
+.card-inner{
+width:100%;
+height:100%;
+position:relative;
+transform-style:preserve-3d;
+transition:transform 0.8s;
+}
+
+.card.flipped .card-inner{
+transform:rotateY(180deg);
+}
+
+.card-front,
+.card-back{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border-radius:20px;
+overflow:hidden;
+backface-visibility:hidden;
+}
+
+.card-front{
+background:rgba(30,41,59,0.95);
+border:1px solid rgba(255,255,255,0.15);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.card-front span{
+font-size:4rem;
+}
+
+.card-front h2{
+margin-top:15px;
+font-size:1.4rem;
+color:white;
+}
+
+.card-back{
+background:#1E293B;
+transform:rotateY(180deg);
+padding:15px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.card-back img{
+width:220px;
+height:120px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.card-back p{
+font-size:0.95rem;
+line-height:1.5;
+color:white;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+/* =========================
+LINEA DEL TIEMPO
+========================= */
+
+.timeline{
+position:relative;
+width:90%;
+margin:60px auto;
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+z-index:10;
+}
+
+.timeline-line{
+position:absolute;
+top:35px;
+left:5%;
+width:90%;
+height:6px;
+background:#F59E0B;
+z-index:1;
+border-radius:10px;
+}
+
+.timeline-item{
+position:relative;
+z-index:2;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.timeline-dot{
+width:80px;
+height:80px;
+border-radius:50%;
+background:#1E293B;
+border:3px solid #F59E0B;
+display:flex;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+cursor:pointer;
+transition:0.4s;
+}
+
+.timeline-dot:hover{
+transform:scale(1.1);
+background:#F59E0B;
+color:#0F172A;
+}
+
+.timeline-card{
+display:none;
+width:260px;
+margin-top:20px;
+background:#1E293B;
+padding:15px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.timeline-card img{
+width:100%;
+height:140px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.timeline-card h3{
+color:#F59E0B;
+margin-bottom:10px;
+}
+
+.timeline-card.active{
+display:block;
+}
+/* =========================
+SECTORES ECONÓMICOS
+========================= */
+
+.sector-grid{
+width:90%;
+margin:40px auto;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+}
+
+.sector-card{
+width:260px;
+background:#1E293B;
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:0.4s;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.sector-card:hover{
+transform:
+translateY(-10px)
+rotateX(10deg)
+rotateY(10deg);
+}
+
+.sector-icon{
+font-size:4rem;
+margin-bottom:15px;
+}
+
+.sector-card h3{
+color:#F59E0B;
+margin-bottom:10px;
+}
+
+.sector-card p{
+line-height:1.5;
+}
+/* =========================
+VENTAJAS Y DESVENTAJAS
+========================= */
+
+.compare-container{
+width:90%;
+margin:40px auto;
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.advantages,
+.disadvantages{
+width:450px;
+padding:25px;
+border-radius:25px;
+}
+
+.advantages{
+background:rgba(16,185,129,0.12);
+border:2px solid #10B981;
+}
+
+.disadvantages{
+background:rgba(239,68,68,0.12);
+border:2px solid #EF4444;
+}
+
+.advantages h2,
+.disadvantages h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.compare-card{
+background:#1E293B;
+padding:18px;
+margin-bottom:15px;
+border-radius:15px;
+transition:0.4s;
+font-size:1rem;
+}
+
+.compare-card:hover{
+transform:translateX(10px);
+}
+/* =========================
+DATOS Y ESTADÍSTICAS
+========================= */
+
+.stats-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+width:90%;
+margin:30px auto;
+}
+
+.stat-card{
+width:250px;
+padding:25px;
+background:#1E293B;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.stat-card h2{
+font-size:3rem;
+color:#F59E0B;
+}
+
+.bars-container{
+width:70%;
+margin:40px auto;
+}
+
+.bars-container h2{
+text-align:center;
+margin-bottom:25px;
+}
+
+.bar-box{
+margin-bottom:20px;
+}
+
+.bar-box span{
+display:block;
+margin-bottom:8px;
+}
+
+.bar{
+height:25px;
+background:#334155;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+border-radius:20px;
+background:linear-gradient(90deg,#F59E0B,#10B981);
+}
+
+.fill1{
+width:90%;
+}
+
+.fill2{
+width:80%;
+}
+
+.fill3{
+width:60%;
+}
+
+.fill4{
+width:40%;
+}
+/* =========================
+QUIZ
+========================= */
+
+.quiz-container{
+width:80%;
+max-width:700px;
+margin:30px auto;
+padding:30px;
+background:#1E293B;
+border-radius:25px;
+text-align:center;
+}
+
+.answers{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:25px;
+}
+
+.answer-btn{
+padding:15px;
+border:none;
+border-radius:15px;
+font-size:1rem;
+cursor:pointer;
+background:#334155;
+color:white;
+transition:0.3s;
+}
+
+.answer-btn:hover{
+transform:scale(1.05);
+}
+
+.correct{
+background:#10B981 !important;
+}
+
+.incorrect{
+background:#EF4444 !important;
+}
+
+.final-box{
+width:80%;
+max-width:800px;
+margin:40px auto;
+padding:25px;
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+text-align:center;
+}

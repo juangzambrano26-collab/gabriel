@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quiz Final</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+
+<h1 class="page-title">
+Quiz Final
+</h1>
+
+<div class="quiz-container">
+
+<h2 id="question">
+¿Cuál es la moneda oficial del Ecuador?
+</h2>
+
+<div class="answers">
+
+<button class="answer-btn" onclick="checkAnswer(this,false)">
+Euro
+</button>
+
+<button class="answer-btn" onclick="checkAnswer(this,true)">
+Dólar
+</button>
+
+<button class="answer-btn" onclick="checkAnswer(this,false)">
+Peso
+</button>
+
+<button class="answer-btn" onclick="checkAnswer(this,false)">
+Real
+</button>
+
+</div>
+
+<h3>
+Puntaje:
+<span id="score">0</span>
+</h3>
+
+<p id="result"></p>
+
+</div>
+
+<div class="final-box">
+
+<h2>
+Conclusión
+</h2>
+
+<p>
+El capitalismo ha influido en el desarrollo económico del Ecuador mediante las exportaciones, la inversión privada y el comercio. Aunque presenta ventajas como el crecimiento económico, también genera desafíos relacionados con la desigualdad y la distribución de la riqueza.
+</p>
+
+</div>
+
+<nav class="navigation">
+
+<a href="datos.html" class="nav-btn">
+◀ Atrás
+</a>
+
+<a href="index.html" class="nav-btn home-btn">
+🏠 Inicio
+</a>
+
+<a href="#" class="nav-btn disabled">
+Fin
+</a>
+
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
